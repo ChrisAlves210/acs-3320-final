@@ -2,3 +2,152 @@
    site.css: Fixit's page-specific CSS.
    Part 3 goes here. Don't edit your framework file for Part 3.
    ========================================================== */
+
+@layer overrides {
+  :root {
+    --brand: oklch(0.68 0.16 50);
+    --accent: oklch(0.43 0.12 50);
+    --color-accent: var(--accent);
+    --color-focus: var(--accent);
+    --color-on-accent: var(--neutral-0);
+    --color-warning: oklch(0.48 0.13 50);
+  }
+
+  body > main > section:first-child {
+    --color-bg: oklch(0.2 0.03 50);
+    --color-surface: oklch(0.27 0.04 50);
+    --color-fg: oklch(0.98 0.01 50);
+    --color-fg-muted: oklch(0.87 0.02 50);
+    --color-accent: oklch(0.83 0.12 50);
+    --color-focus: oklch(0.88 0.1 50);
+
+    padding: var(--space-7) var(--space-5);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body > main > section:first-child :is(h1, strong) {
+    color: var(--color-fg);
+  }
+
+  body > main > section:first-child .btn {
+    --btn-background: var(--color-accent);
+    --btn-foreground: oklch(0.2 0.03 50);
+    --btn-border: var(--color-accent);
+    --btn-hover-background: oklch(0.9 0.09 50);
+    --btn-active-background: oklch(0.76 0.13 50);
+  }
+
+  body > main > section:first-child .btn--secondary {
+    --btn-background: transparent;
+    --btn-foreground: var(--color-fg);
+    --btn-border: var(--color-accent);
+    --btn-hover-background: var(--color-surface);
+    --btn-active-background: oklch(0.34 0.05 50);
+  }
+
+  #events {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  #events > h2 {
+    grid-column: 1 / -1;
+  }
+
+  #events .card {
+    margin-top: 0;
+    min-width: 0;
+  }
+
+  #events .card:has(.btn:disabled) {
+    border-style: dashed;
+    box-shadow: none;
+  }
+
+  #events .btn:disabled {
+    opacity: 0.75;
+  }
+
+  @media (min-width: 48rem) {
+    #events {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  body > header.navbar > p {
+    margin: 0;
+  }
+
+  .navbar__brand {
+    display: inline-block;
+  }
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navbar__links {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (max-width: 30rem) {
+    body > header.navbar {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .navbar__links {
+      flex-wrap: wrap;
+      gap: var(--space-1);
+    }
+  }
+}
+
+/* These unlayered rules intentionally override MailBlast's unlayered CSS. */
+.mb-widget {
+  padding: var(--space-5);
+  border: var(--border-width) solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-fg);
+  font-family: var(--sans);
+}
+
+.mb-title {
+  color: var(--color-accent);
+  font-family: var(--serif);
+}
+
+.mb-text,
+.mb-label {
+  font-family: var(--sans);
+}
+
+.mb-input {
+  border-color: var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: inherit;
+}
+
+.mb-button {
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-family: inherit;
+}
+
+.mb-input:focus-visible,
+.mb-button:focus-visible {
+  outline: var(--focus-width) solid var(--color-focus);
+  outline-offset: var(--space-1);
+}

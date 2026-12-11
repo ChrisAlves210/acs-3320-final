@@ -52,8 +52,8 @@
       <h1>Don't throw it out. Fix it.</h1>
       <p>Bring your broken things to a Fixit Repair Café. Volunteer fixers help you repair lamps, toasters, clothes, bikes, and more, <strong>for free</strong>. Last year our community kept over two tons of stuff out of the landfill.</p>
       <p>
-        <a href="#events">Book a repair</a>
-        <a href="#volunteer">Become a fixer</a>
+        <a class="btn" href="#events">Book a repair</a>
+        <a class="btn btn--secondary" href="#volunteer">Become a fixer</a>
       </p>
     </section>
 
@@ -63,31 +63,49 @@
       Same time, same coffee.
     </p>
 
-    <section id="events">
+    <section id="events" class="mt-lg">
       <h2>Upcoming events</h2>
 
-      <article>
-        <img src="images/lamps.svg" alt="" width="600" height="400">
-        <h3>Lamp &amp; Electronics Night</h3>
-        <p>Tue, Jan 12 · 6–8 PM · Main Library</p>
-        <p>Flickering lamps, dead radios, chargers that only work at an angle.</p>
-        <a href="#">Book a spot</a>
+      <article class="card">
+        <img class="card__image" src="images/lamps.svg" alt="" width="600" height="400">
+
+        <div class="card__header">
+          <h3>Lamp &amp; Electronics Night</h3>
+        </div>
+
+        <div class="card__body">
+          <p class="text-muted">Tue, Jan 12 · 6–8 PM · Main Library</p>
+          <p>Flickering lamps, dead radios, chargers that only work at an angle.</p>
+          <a class="btn btn--small" href="#">Book a spot</a>
+        </div>
       </article>
 
-      <article>
-        <img src="images/sewing.svg" alt="" width="600" height="400">
-        <h3>Mending Circle</h3>
-        <p>Sat, Jan 16 · 10 AM–1 PM · Westside Community Center</p>
-        <p>Holes, hems, zippers, and buttons. Bring thread if you have it.</p>
-        <a href="#">Book a spot</a>
+      <article class="card">
+        <img class="card__image" src="images/sewing.svg" alt="" width="600" height="400">
+
+        <div class="card__header">
+          <h3>Mending Circle</h3>
+        </div>
+
+        <div class="card__body">
+          <p>Sat, Jan 16 · 10 AM–1 PM · Westside Community Center</p>
+          <p>Holes, hems, zippers, and buttons. Bring thread if you have it.</p>
+          <a class="btn btn--small" href="#">Book a spot</a>
+        </div>
       </article>
 
-      <article>
-        <img src="images/bikes.svg" alt="" width="600" height="400">
-        <h3>Bike Tune-Up Day</h3>
-        <p>Sun, Jan 24 · 9 AM–12 PM · Fixit Garage</p>
-        <p>Brakes, gears, flats, and chains. Sold out: join the waitlist at the door.</p>
-        <button type="button" disabled>Sold out</button>
+      <article class="card">
+        <img class="card__image" src="images/bikes.svg" alt="" width="600" height="400">
+
+        <div class="card__header">
+          <h3>Bike Tune-Up Day</h3>
+        </div>
+
+        <div class="card__body">
+          <p>Sun, Jan 24 · 9 AM–12 PM · Fixit Garage</p>
+          <p>Brakes, gears, flats, and chains. Sold out: join the waitlist at the door.</p>
+          <button class="btn btn--small" type="button" disabled>Sold out</button>
+        </div>
       </article>
     </section>
 
@@ -205,7 +223,7 @@
         <input id="tools" name="tools" type="checkbox">
         <label for="tools">I have my own tools</label>
 
-        <button type="submit">Sign me up</button>
+        <button class="btn" type="submit">Sign me up</button>
       </form>
     </section>
 
