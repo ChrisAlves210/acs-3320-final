@@ -6,7 +6,7 @@
   <title>Fixit Repair Café</title>
 
   <!-- 1. Link YOUR framework here -->
-  <link rel="stylesheet" href="your-framework.css">
+  <link rel="stylesheet" href="framework.css">
 
   <!-- 2. The newsletter company's widget. Don't edit this file. -->
   <link rel="stylesheet" href="vendor/mailblast-widget.css">
@@ -15,6 +15,21 @@
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
+  <script>
+    document.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href]');
+      if (link && !link.target && link.href.startsWith(window.location.origin)) {
+        e.preventDefault();
+        if (document.startViewTransition) {
+          document.startViewTransition(() => {
+            window.location.href = link.href;
+          });
+        } else {
+          window.location.href = link.href;
+        }
+      }
+    });
+  </script>
 
   <header>
     <p><a href="#">Fixit Repair Café</a></p>
@@ -39,7 +54,11 @@
       </p>
     </section>
 
-    <p><strong>Location change:</strong> The January 9 café has moved to the <em>Main Library</em>, Room B. Same time, same coffee.</p>
+    <p class="alert alert--warning">
+      <strong>Location change:</strong>
+      The January 9 café has moved to the <em>Main Library</em>, Room B.
+      Same time, same coffee.
+    </p>
 
     <section id="events">
       <h2>Upcoming events</h2>

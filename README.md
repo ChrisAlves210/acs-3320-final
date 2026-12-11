@@ -10,8 +10,7 @@ This is the real-world test from the CSS Framework assignment. Can a developer u
 
 ## Rules
 
-- **Allowed:** your own notes and repos, the course lessons, the Design Formulas cheat sheet, MDN, browser DevTools, WAVE, and contrast checkers.
-- **Not allowed:** AI tools of any kind. Turn off Copilot and other AI in your editor before you start, and ignore AI answers in search results.
+
 - **HTML:** you may add classes and attributes, wrap elements in a `<div>` (for example, to give a card a body), and change the `<link>` tags in the `<head>`. Don't change the text.
 - **Don't edit** `vendor/mailblast-widget.css`. It belongs to another company.
 

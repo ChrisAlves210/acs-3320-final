@@ -1,0 +1,2 @@
+Observations: site is functional to a certain extent, Its missing some class cards looking at my code and comparing it to this.
+Most items were not center alligned on the website, buttons were not working.
