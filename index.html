@@ -31,14 +31,17 @@
     });
   </script>
 
-  <header>
-    <p><a href="#">Fixit Repair Café</a></p>
+  <header class="navbar">
+    <p>
+      <a class="navbar__brand" href="#">Fixit Repair Café</a>
+    </p>
+
     <nav aria-label="Main">
-      <ul>
-        <li><a href="#" aria-current="page">Home</a></li>
-        <li><a href="#events">Events</a></li>
-        <li><a href="#volunteer">Volunteer</a></li>
-        <li><a href="#faq">FAQ</a></li>
+      <ul class="navbar__links">
+        <li><a class="navbar__link" href="#" aria-current="page">Home</a></li>
+        <li><a class="navbar__link" href="#events">Events</a></li>
+        <li><a class="navbar__link" href="#volunteer">Volunteer</a></li>
+        <li><a class="navbar__link" href="#faq">FAQ</a></li>
       </ul>
     </nav>
   </header>
@@ -146,19 +149,19 @@
     <section id="faq">
       <h2>Questions</h2>
 
-      <details>
-        <summary>Does it cost anything?</summary>
-        <p>No. Repairs are free. If you need a new part, you pay for the part. Donations keep the café running.</p>
+      <details class="accordion">
+        <summary class="accordion__trigger">Does it cost anything?</summary>
+        <p class="accordion__content">No. Repairs are free. If you need a new part, you pay for the part. Donations keep the café running.</p>
       </details>
 
-      <details>
-        <summary>What if it can't be fixed?</summary>
-        <p>We'll tell you why, and help you recycle it properly.</p>
+      <details class="accordion">
+        <summary class="accordion__trigger">What if it can't be fixed?</summary>
+        <p class="accordion__content">We'll tell you why, and help you recycle it properly.</p>
       </details>
 
-      <details>
-        <summary>Can I bring more than one thing?</summary>
-        <p>Yes, but book a spot for each one, so everyone gets a turn.</p>
+      <details class="accordion">
+        <summary class="accordion__trigger">Can I bring more than one thing?</summary>
+        <p class="accordion__content">Yes, but book a spot for each one, so everyone gets a turn.</p>
       </details>
     </section>
 
